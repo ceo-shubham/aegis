@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<title>AEGIS AI Passport - Universal Digital Identity for AI Agents</title>
+<link rel="icon" type="image/png" href="assets/img/logo.png" />
+<link rel="shortcut icon" type="image/png" href="assets/img/logo.png" />
+<link rel="stylesheet" href="assets/css/desktop.css" />
+<link rel="stylesheet" href="assets/css/window.css" />
+<link rel="stylesheet" href="assets/css/passport.css" />
+<link rel="stylesheet" href="assets/css/animations.css" />
+<link rel="stylesheet" href="assets/css/tutorial.css" />
+<link rel="stylesheet" href="assets/css/win98.css" />
+<link rel="stylesheet" href="assets/css/shopping.css" />
+</head>
+<body class="xp-desktop">
+
+<!-- Boot Screen -->
+<div id="bootScreen" class="boot-screen hidden">
+  <div class="boot-logo">
+    <div class="boot-shield">AEGIS</div>
+    <div class="boot-tagline">Initializing AI Passport Infrastructure...</div>
+  </div>
+  <div class="boot-bar"><div class="boot-bar-fill"></div></div>
+  <div class="boot-messages">
+    <div data-delay="0">Loading cryptographic engine.....OK</div>
+    <div data-delay="400">Verifying Gemma AI module........OK</div>
+    <div data-delay="800">Connecting to AEGIS Trust Network...OK</div>
+    <div data-delay="1200">Loading passport database..........OK</div>
+    <div data-delay="1600">Initializing Y2K UI subsystem......OK</div>
+    <div data-delay="2000" class="boot-final">Welcome to AEGIS AI Passport</div>
+  </div>
+</div>
+
+<!-- Desktop Background -->
+<div id="desktop" class="xp-desktop-bg hidden">
+  <div class="desktop-wallpaper"></div>
+</div>
+
+<!-- Desktop Icons -->
+<div id="desktopIcons" class="desktop-icons hidden">
+  <div class="desktop-icon" data-window="negotiate">
+    <div class="icon-img icon-trust" style="background:#2d6a2d !important;"></div>
+    <div class="icon-label">AI Negotiator</div>
+  </div>
+  <div class="desktop-icon" data-window="myComputer">
+    <div class="icon-img icon-monitor"></div>
+    <div class="icon-label">My Agents</div>
+  </div>
+  <div class="desktop-icon" data-window="passportMgr">
+    <div class="icon-img icon-passport"></div>
+    <div class="icon-label">Passport Manager</div>
+  </div>
+  <div class="desktop-icon" data-window="registry">
+    <div class="icon-img icon-registry"></div>
+    <div class="icon-label">Register Agent</div>
+  </div>
+  <div class="desktop-icon" data-window="permissions">
+    <div class="icon-img icon-shield"></div>
+    <div class="icon-label">Permissions</div>
+  </div>
+  <div class="desktop-icon" data-window="activity">
+    <div class="icon-img icon-log"></div>
+    <div class="icon-label">Activity Log</div>
+  </div>
+  <div class="desktop-icon" data-window="trust">
+    <div class="icon-img icon-trust"></div>
+    <div class="icon-label">Trust Network</div>
+  </div>
+  <div class="desktop-icon" data-window="gemma">
+    <div class="icon-img icon-gemma"></div>
+    <div class="icon-label">Gemma AI</div>
+  </div>
+  <div class="desktop-icon" data-window="about">
+    <div class="icon-img icon-info"></div>
+    <div class="icon-label">About AEGIS</div>
+  </div>
+  <div class="desktop-icon" data-window="browser">
+    <div class="icon-img icon-browser"></div>
+    <div class="icon-label">AegisExplorer</div>
+  </div>
+  <div class="desktop-icon" data-window="bot">
+    <div class="icon-img icon-bot"></div>
+    <div class="icon-label">ZYANIX Bot</div>
+  </div>
+</div>
+
+<!-- Taskbar -->
+<div id="taskbar" class="xp-taskbar hidden">
+  <div class="taskbar-start" id="startButton">
+    <div class="start-flag">
+      <div class="start-flag-inner">
+        <span class="sf-r"></span>
+        <span class="sf-g"></span>
+        <span class="sf-b2"></span>
+        <span class="sf-y"></span>
+      </div>
+    </div>
+    <div class="start-label">start</div>
+  </div>
+  <div class="taskbar-windows" id="taskbarWindows"></div>
+  <div class="taskbar-tray">
+    <div class="tray-icon" id="trayClock">12:00 PM</div>
+    <div class="tray-icon tray-aegis" title="AEGIS Trust Network: ONLINE">AEGIS●</div>
+  </div>
+</div>
+
+<!-- Start Menu -->
+<div id="startMenu" class="start-menu hidden">
+
+  <!-- Top: app list -->
+  <div class="sm-list">
+    <div class="sm-item" data-window="negotiate">
+      <div class="sm-icon" style="background:linear-gradient(135deg,#2d8a2d 0%,#1a5a1a 100%);">🤝</div>
+      <div class="sm-label">AI Price Negotiator</div>
+    </div>
+    <div class="sm-item" data-window="myComputer">
+      <div class="sm-icon" style="background:linear-gradient(135deg,#4ab0f0 0%,#1878d0 100%);">🖥</div>
+      <div class="sm-label">My Agents</div>
+    </div>
+    <div class="sm-item" data-window="passportMgr">
+      <div class="sm-icon" style="background:linear-gradient(135deg,#5cc8f8 0%,#1888e0 100%);">🛡</div>
+      <div class="sm-label">My Passport</div>
+    </div>
+    <div class="sm-item" data-window="permissions">
+      <div class="sm-icon" style="background:linear-gradient(135deg,#f0b040 0%,#d07010 100%);">🔑</div>
+      <div class="sm-label">Permissions</div>
+    </div>
+    <div class="sm-item" data-window="registry">
+      <div class="sm-icon" style="background:linear-gradient(135deg,#50c8f0 0%,#1070c0 100%);">📋</div>
+      <div class="sm-label">Register Agent</div>
+    </div>
+    <div class="sm-item" data-window="trust">
+      <div class="sm-icon" style="background:linear-gradient(135deg,#f0a030 0%,#c06010 100%);">🕸</div>
+      <div class="sm-label">Trust Score</div>
+    </div>
+    <div class="sm-item" data-window="activity">
+      <div class="sm-icon" style="background:linear-gradient(135deg,#f0a030 0%,#c06010 100%);">📜</div>
+      <div class="sm-label">Activity Log</div>
+    </div>
+    <div class="sm-item" data-window="gemma">
+      <div class="sm-icon" style="background:linear-gradient(135deg,#a0a0a0 0%,#606060 100%);">🧠</div>
+      <div class="sm-label">Gemma AI</div>
+    </div>
+
+    <div class="sm-divider"></div>
+
+    <div class="sm-item" data-window="browser">
+      <div class="sm-icon" style="background:linear-gradient(135deg,#1f6fd0 0%,#0a3a8c 100%);">IE</div>
+      <div class="sm-label">AegisExplorer</div>
+    </div>
+    <div class="sm-item" data-window="bot">
+      <div class="sm-icon" style="background:linear-gradient(135deg,#6cb6ff 0%,#1f4fb8 100%);">ZA</div>
+      <div class="sm-label">ZYANIX Bot</div>
+    </div>
+
+    <div class="sm-divider"></div>
+
+    <div class="sm-item" data-window="about">
+      <div class="sm-icon" style="background:linear-gradient(135deg,#4090e0 0%,#1050b0 100%);">❓</div>
+      <div class="sm-label">Help and Support</div>
+    </div>
+    <div class="sm-item sm-item-tutorial" id="restartTutorialBtn">
+      <div class="sm-icon" style="background:linear-gradient(135deg,#f0a030 0%,#c06010 100%);">▶</div>
+      <div class="sm-label">Restart Tutorial</div>
+    </div>
+    <div class="sm-item sm-shutdown" id="shutdownBtn">
+      <div class="sm-icon" style="background:linear-gradient(135deg,#f05050 0%,#c01010 100%);">⏻</div>
+      <div class="sm-label">Shut Down</div>
+    </div>
+
+    <div class="sm-divider"></div>
+
+  </div>
+
+  <!-- Bottom: ZYANIX brand bar -->
+  <div class="sm-brand-bar">
+    <div class="sm-brand-left">
+      <div class="sm-brand-name">ZYANIX</div>
+      <div class="sm-brand-sub">by Shubham Pathak</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Window Container -->
+<div id="windowContainer" class="window-container"></div>
+
+<!-- Welcome Dialog -->
+<div id="welcomeDialog" class="xp-window xp-window-sm hidden" style="left:50%;top:50%;transform:translate(-50%,-50%);">
+  <div class="xp-titlebar">
+    <div class="xp-titlebar-icon icon-info-sm"></div>
+    <div class="xp-titlebar-text">AEGIS AI Passport - First Run</div>
+    <div class="xp-titlebar-controls">
+      <div class="xp-btn xp-btn-close" onclick="closeWelcome()">×</div>
+    </div>
+  </div>
+  <div class="xp-window-body welcome-body">
+    <div class="welcome-shield">AEGIS</div>
+    <div class="welcome-title">Welcome to the First Digital Identity &amp; Trust Infrastructure for AI Agents</div>
+    <div class="welcome-sub">AEGIS AI Passport issues every autonomous agent a cryptographically signed identity, granular permissions, a trust score, and a transparent activity ledger — before it touches the open internet.</div>
+    <div class="welcome-grid">
+      <div class="welcome-card"><div class="welcome-card-num">01</div><div class="welcome-card-title">Register</div><div class="welcome-card-text">Create a passport for your AI agent in seconds.</div></div>
+      <div class="welcome-card"><div class="welcome-card-num">02</div><div class="welcome-card-title">Authorize</div><div class="welcome-card-text">Define exact browsing, email, payment, API scopes.</div></div>
+      <div class="welcome-card"><div class="welcome-card-num">03</div><div class="welcome-card-title">Verify</div><div class="welcome-card-text">Every site call is cryptographically verified.</div></div>
+      <div class="welcome-card"><div class="welcome-card-num">04</div><div class="welcome-card-title">Trust</div><div class="welcome-card-text">Behavior builds a public trust score over time.</div></div>
+    </div>
+    <div class="welcome-actions">
+      <button class="xp-btn xp-btn-primary" onclick="openWindow('bot'); closeWelcome();">🤖 Try AI Shopping Demo</button>
+      <button class="xp-btn" onclick="openWindow('registry'); closeWelcome();">Register My First Agent</button>
+      <button class="xp-btn" onclick="closeWelcome()">Continue</button>
+    </div>
+    <div class="welcome-footnote">Powered by Gemma AI reasoning engine · AEGIS Trust Network · Built by <strong>ZYANIX</strong> — Shubham Pathak</div>
+  </div>
+</div>
+
+<!-- ZYANIX Splash -->
+<div id="zyarixSplash" class="zyanix-splash hidden">
+  <div class="zyanix-splash-box">
+    <div class="zyanix-logo-wrap">
+      <div class="zyanix-logo-text">ZYANIX</div>
+      <div class="zyanix-logo-line"></div>
+      <div class="zyanix-sub">presents</div>
+    </div>
+    <div class="zyanix-product">AEGIS AI Passport</div>
+    <div class="zyanix-owner">by <strong>Shubham Pathak</strong></div>
+    <div class="zyanix-bar-wrap"><div class="zyanix-bar"></div></div>
+    <div class="zyanix-click-prompt">Click anywhere to continue</div>
+  </div>
+</div>
+
+<!-- Notification Container -->
+<div id="notificationContainer" class="notification-container"></div>
+
+<!-- Sound Triggers -->
+<audio id="clickSound" preload="auto"><source src="data:audio/wav;base64,UklGRhwAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=" type="audio/wav"></audio>
+
+<script src="assets/js/state.js"></script>
+<script src="assets/js/crypto.js"></script>
+<script src="assets/js/gemma.js"></script>
+<script src="assets/js/windows.js"></script>
+<script src="assets/js/apps/myComputer.js"></script>
+<script src="assets/js/apps/passportMgr.js"></script>
+<script src="assets/js/apps/registry.js"></script>
+<script src="assets/js/apps/permissions.js"></script>
+<script src="assets/js/apps/activity.js"></script>
+<script src="assets/js/apps/trust.js"></script>
+<script src="assets/js/apps/gemma.js"></script>
+<script src="assets/js/apps/about.js"></script>
+<script src="assets/js/apps/browser.js"></script>
+<script src="assets/js/apps/bot.js"></script>
+<script src="assets/js/apps/negotiate.js"></script>
+<script src="assets/js/tutorial.js"></script>
+<script src="assets/js/boot.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
